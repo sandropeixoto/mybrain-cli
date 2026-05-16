@@ -1,0 +1,27 @@
+{
+  "name": "mybrain-cli",
+  "version": "0.1.0",
+  "description": "CLI for MyBrain note-taking app",
+  "type": "module",
+  "bin": {
+    "mybrain": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "files": ["dist"],
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "cli-table3": "^0.6.5",
+    "commander": "^12.0.0",
+    "ora": "^8.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0"
+  }
+}
